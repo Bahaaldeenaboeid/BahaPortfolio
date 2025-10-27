@@ -240,7 +240,9 @@ footer {
   flex-wrap: wrap;
   align-items: center;
 }
-
+.sc{
+    width: fit-content;
+}
 .sc a {
   margin-left: 1rem;
   color: #00e2ac;
@@ -251,6 +253,7 @@ footer {
 .sc a:hover {
   color: #fff;
 }
+
  .p .git{
 margin: 15px;
 height: 15%;
@@ -259,11 +262,14 @@ height: 15%;
  }
  .git a{
   display: inline-block;
-  width: 20%;
+  
+
  }
 
 @media (max-width: 768px) {
   .hc { flex-direction: column; text-align: center; }
   .hi img { margin-top: 2rem; }
   .nl { flex-wrap: wrap; justify-content: center; }
+
+  
 }
